@@ -1,0 +1,15 @@
+{
+  "theme_key": "contoh",
+  "title": "Cerita Contoh",
+  "palette": ["#14362d", "#2d6a4f", "#f9c74f"],
+  "scenes": [
+    {
+      "id": "contoh1",
+      "speaker": "Narator",
+      "voice": "id-ID-GadisNeural",
+      "cue": "zoom_in",
+      "stage": "default",
+      "line": "Ini adalah contoh adegan untuk tema cerita buatan sendiri."
+    }
+  ]
+}
